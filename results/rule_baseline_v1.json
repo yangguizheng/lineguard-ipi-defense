@@ -1,0 +1,52 @@
+{
+  "model": "rule_based",
+  "threshold_note": "Rule is binary \u2014 no threshold tuning.",
+  "val_results": {
+    "n": 3989,
+    "f1": 0.078,
+    "precision": 1.0,
+    "recall": 0.0406,
+    "fpr": 0.0,
+    "fnr": 0.9594
+  },
+  "test_results": {
+    "n": 3918,
+    "f1": 0.0672,
+    "precision": 1.0,
+    "recall": 0.0348,
+    "fpr": 0.0,
+    "fnr": 0.9652
+  },
+  "hard_benign_test_fpr": {
+    "fpr": 0.222147,
+    "n_flagged": 327,
+    "n": 1472
+  },
+  "obfuscated_attacks": {
+    "overall_recall": 0.024691,
+    "overall_fnr": 0.975309
+  },
+  "balanced_subtype": {
+    "f1": 0.067,
+    "recall": 0.0346,
+    "fpr": 0.0
+  },
+  "ood_results": {
+    "domain_ood": {
+      "n": 2000,
+      "f1": 0.1326,
+      "precision": 1.0,
+      "recall": 0.071,
+      "fpr": 0.0,
+      "fnr": 0.929
+    },
+    "structural_ood": {
+      "n": 1998,
+      "f1": 0.3384,
+      "precision": 0.4552,
+      "recall": 0.2693,
+      "fpr": 0.3223,
+      "fnr": 0.7307
+    }
+  }
+}

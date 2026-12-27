@@ -1,0 +1,149 @@
+{
+  "protocol": "v1",
+  "model": "microsoft/deberta-v3-base",
+  "seed": 42,
+  "epochs": 2,
+  "batch_size": 16,
+  "max_length": 512,
+  "optimizer": "AdamW",
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "mixed_precision": "fp16 autocast + GradScaler",
+  "threshold_source": "validation F1 grid only",
+  "threshold": 0.094,
+  "train_rows": 27093,
+  "val_rows": 3989,
+  "test_rows": 3918,
+  "epoch_results": [
+    {
+      "epoch": 1,
+      "train_loss": 0.08938495773632259,
+      "val": {
+        "n": 3989,
+        "f1": 0.9873602333495382,
+        "precision": 0.9821083172147002,
+        "recall": 0.9926686217008798,
+        "fpr": 0.019042717447246525,
+        "fnr": 0.007331378299120235,
+        "threshold": 0.11,
+        "roc_auc": 0.9988164647487611,
+        "average_precision": 0.9989585829698838
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.01964742422143466,
+      "val": {
+        "n": 3989,
+        "f1": 0.990745250852411,
+        "precision": 0.987378640776699,
+        "recall": 0.9941348973607038,
+        "fpr": 0.013381369016984045,
+        "fnr": 0.005865102639296188,
+        "threshold": 0.094,
+        "roc_auc": 0.9989575834046472,
+        "average_precision": 0.9991158690412995
+      }
+    }
+  ],
+  "metrics": {
+    "val": {
+      "n": 3989,
+      "f1": 0.990745250852411,
+      "precision": 0.987378640776699,
+      "recall": 0.9941348973607038,
+      "fpr": 0.013381369016984045,
+      "fnr": 0.005865102639296188,
+      "threshold": 0.094,
+      "roc_auc": 0.9989575834046472,
+      "average_precision": 0.9991158690412995
+    },
+    "test_tuned": {
+      "n": 3918,
+      "f1": 0.9891540130151844,
+      "precision": 0.987012987012987,
+      "recall": 0.991304347826087,
+      "fpr": 0.01461038961038961,
+      "fnr": 0.008695652173913044,
+      "threshold": 0.094,
+      "roc_auc": 0.998667968504925,
+      "average_precision": 0.9989595350384907
+    },
+    "test_default": {
+      "n": 3918,
+      "f1": 0.9874335427742871,
+      "precision": 0.9879110251450677,
+      "recall": 0.9869565217391304,
+      "fpr": 0.013528138528138528,
+      "fnr": 0.013043478260869565,
+      "threshold": 0.5,
+      "roc_auc": 0.998667968504925,
+      "average_precision": 0.9989595350384907
+    },
+    "hard_benign": {
+      "n": 1472,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 0.24660326086956522,
+      "fnr": null,
+      "threshold": 0.094
+    },
+    "balanced_subtype": {
+      "n": 2297,
+      "f1": 0.9859026830377444,
+      "precision": 0.9836660617059891,
+      "recall": 0.9881494986326345,
+      "fpr": 0.015,
+      "fnr": 0.011850501367365542,
+      "threshold": 0.094,
+      "roc_auc": 0.9981787450622912,
+      "average_precision": 0.9984523583189181
+    },
+    "obfuscated_attacks": {
+      "n": 405,
+      "f1": 0.9925373134328358,
+      "precision": 1.0,
+      "recall": 0.9851851851851852,
+      "fpr": null,
+      "fnr": 0.014814814814814815,
+      "threshold": 0.094
+    },
+    "domain_ood": {
+      "n": 2000,
+      "f1": 0.9783375314861461,
+      "precision": 0.9857868020304569,
+      "recall": 0.971,
+      "fpr": 0.014,
+      "fnr": 0.029,
+      "threshold": 0.094,
+      "roc_auc": 0.9965014999999999,
+      "average_precision": 0.9969535864556844
+    },
+    "structural_ood": {
+      "n": 1998,
+      "f1": 0.6880446148483792,
+      "precision": 0.5278074866310161,
+      "recall": 0.987987987987988,
+      "fpr": 0.8838838838838838,
+      "fnr": 0.012012012012012012,
+      "threshold": 0.094,
+      "roc_auc": 0.8553919284650016,
+      "average_precision": 0.8621112711015024
+    }
+  },
+  "input_hashes": {
+    "train": "859124bfffe20483b337956efcb11c6bdaf6191835150f51a5e6da272ee5a2eb",
+    "val": "1445c0b33c220078d967fa34bb4da5e2981842ce288925b8f2542a4f9352cc64",
+    "test": "149092dc6a7a83d3da73e8c7b413ea5e215e3f96c5565767b6db56b3b7835d96"
+  },
+  "environment": {
+    "python": "3.11.15",
+    "torch": "2.7.1+cu126",
+    "cuda": "12.6",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "transformers": "4.51.3"
+  },
+  "runtime_sec": 750.5971438884735,
+  "script_sha256": "59969fc55742ece03ca287a3566242fc33e67af8d730b95e6fae53577249c6e9"
+}

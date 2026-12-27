@@ -1,0 +1,15 @@
+{
+  "title": "LineGuard: Label-Balanced Dual-View Detection and Line-Level Sanitization for Benign-Safe Indirect Prompt Injection Defense",
+  "upload_type": "software",
+  "description": "Reproducible research codebase, experimental protocols, aggregated benchmark results, and figure generation scripts for LineGuard, a three-layer indirect prompt injection defense combining label-balanced structural-invariance training, validation-gated dual-view scoring, and line-level tool-output sanitization for tool-augmented LLM agents.",
+  "license": "MIT",
+  "keywords": [
+    "indirect prompt injection",
+    "LLM agent security",
+    "structural-invariance training",
+    "dual-view classification",
+    "line-level sanitization",
+    "AgentDojo"
+  ],
+  "access_right": "open"
+}

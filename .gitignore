@@ -1,0 +1,18 @@
+# Large model weights, raw datasets, and runtime logs
+models/
+data/
+hf_cache/
+logs/
+agentdojo_runs*/
+predictions/
+outputs/
+figures/rendered/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
